@@ -148,8 +148,45 @@ in Section 3.7</p></td>
 </tr>
 </tbody></table>
 
+
+If the pattern 2 and pattern 3 are defined only using one sentence like this example, then the corresponding json pattern key is turned into a string which contains that definition.
+
+<table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr>
+<td colspan="4" valign="top" width="739"><p align="center">P-C   ‘GROWTH/CULTIVATION/HUSBANDRY’</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p align="center">INFORMAL Stems</p></td>
+<td colspan="2" valign="top" width="370"><p align="center">FORMAL Stems</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p>1. growth</p></td>
+<td colspan="2" valign="top" width="370"><p>1. growth (plant)</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p>2. function as guardian</p></td>
+<td colspan="2" valign="top" width="370"><p>2. cultivate</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p>3. nurture</p></td>
+<td colspan="2" valign="top" width="370"><p>3. to garden</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p align="center">COMPLEMENTARY Stems</p></td>
+<td colspan="2" valign="top" width="370"><p align="center">COMPLEMENTARY Stems</p></td>
+</tr>
+<tr>
+<td valign="top" width="185"><p>Same as above 3 stems referring    to act itself</p></td>
+<td valign="top" width="185"><p>Same as above 3 stems referring    to (anticipated) result/effect</p></td>
+<td valign="top" width="185"><p>Same as above 3 stems referring    to act itself</p></td>
+<td valign="top" width="185"><p>Same as above 3 stems referring    to (anticipated) result/effect</p></td>
+</tr>
+</tbody></table>
+
+
+
 ## Appendix roots
-Appendix roots are roots that are based on other roots. Here is how they are typically listed in the Ithkuil I lexicon:
+Appendix roots are roots that depend on other roots to be defined. Here is how they are typically listed in the Ithkuil I lexicon:
 ```
 The stem pattern for the following Class 9 roots are identical to the pattern for the Class 6 root N-Ġ ‘LIQUID/FLUID:
 SK-P’    ‘paint’
@@ -170,7 +207,7 @@ TL-K’     rubbing alcohol       isopropyl alcohol
 TL-Q’     methanol              methyl alcohol
 ```
 
-It is incredibly tedious work to manually make so many root tables that are variations of `N-Ġ ‘LIQUID/FLUID’`, (unless you use an AI to automatically do that?), so we list it only using `name`, `root` and `base` (the root it's based on). Here is the root for paint as an example
+It's tedious work to manually write so many root tables based on the same root, (unless you use an AI to automatically do that?), so we list it only using `name`, `root` and `base` (the root it's based on). Here is the root for paint as an example
 
 <details>
   <summary>Click to see JSON</summary>
@@ -197,11 +234,9 @@ SSD is a special affix whose meaning is specific to each root. Think of it as 10
 
 These degrees are added to the normal root under the array `ssd` like this. Unallocated/unassigned degrees are listed as empty strings.
 ```
-"ssd": [
-    {
+"ssd": {
       "all": ["meat of fruit", "seed within fruit", "rind", ...]
     }
-  ]
 ```
 The reason why we don't just list the degrees directly is because some roots have SSDs that apply to specific stems. (In the example above this is not true so `all` is used.) For example:
 ```
@@ -210,33 +245,12 @@ SSD derivatives for Informal Stem 2:  wheel, jack, wedge, fulcrum, pulley, sling
 ```
 In that case, we follow the shortenings I listed but in lowercase and add them like this:
 ```
-"ssd": [
-    {
+"ssd": {
       "is1": ["awl", "pliers", "screwdriver", ...]
       "is2": ["wheel", "jack", "wedge", ...]
     }
-  ]
 ```
 <details>
-  <summary>Click to see JSON</summary>
-<pre><code>
-{
-  "root": ...
-  ...
-  "ssd": [
-    "1",
-    "2",
-    "3",
-    "4",
-    "5",
-    "6",
-    "7",
-    "8",
-    "9"
-  ]
-}
-</code></pre>
-</details>
 
 ## Affixes
 
