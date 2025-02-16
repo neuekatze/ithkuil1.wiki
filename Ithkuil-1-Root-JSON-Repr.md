@@ -54,7 +54,7 @@ The root table is split into two **formalities**, then into three **patterns**, 
 so **`IP2S3`** is **informal pattern 2 stem 3**.
 
 
-To encode this to JSON, one should put the name of the root, then one should first encode the biliteral root in an array with the first and second chunk of the root seperate (both lowercase). Then it should list each pattern as an array with 3 stems each. The patterns being `ip1, ip2, ip3, fp1, fp2, fp3`. 
+To encode this to JSON, one should put the name of the root, then one should first encode the biliteral root in an array with the first and second chunk of the root seperate (both lowercase). Then it should list each pattern as an array with 3 stems each. The patterns being `ip1, ip2, ip3, fp1, fp2, fp3`.
 
 
 <details>
@@ -66,6 +66,7 @@ To encode this to JSON, one should put the name of the root, then one should fir
     "n",
     "k"
   ],
+  "formality": true,
   "ip1": [
     "IP1S1",
     "IP1S2",
@@ -99,6 +100,46 @@ To encode this to JSON, one should put the name of the root, then one should fir
 }
 </code></pre>
 </details>
+
+There is also the boolean value of `formality` that specifies if a root makes a distinction of formality. If it doesnt, then formal pattern values are omitted. Here is an example of a root that doesnt have a formality:
+
+<table border="1" cellpadding="0" cellspacing="0">
+<tbody><tr>
+<td colspan="3" valign="top" width="739"><p align="center">N-S   ‘SEVEN’</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p align="center">INFORMAL Stems</p></td>
+<td valign="top" width="370"><p align="center">FORMAL Stems</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p>1. 7 in number</p></td>
+<td rowspan="7" valign="top" width="370"><p>FORMAL stems for this 
+root have the same meanings as the    INFORMAL stems except that they 
+are applied in official, authorized,    permanent contexts as described 
+in Section 3.7</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p>2. sevenfold</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p>3. seventh</p></td>
+</tr>
+<tr>
+<td colspan="2" valign="top" width="370"><p align="center">COMPLEMENTARY Stems</p></td>
+</tr>
+<tr>
+<td valign="top" width="185"><p>1. 7x</p></td>
+<td valign="top" width="185"><p>1. x/7</p></td>
+</tr>
+<tr>
+<td valign="top" width="185"><p>2. be/make/do 7 times</p></td>
+<td valign="top" width="185"><p>2. divide into 7 parts</p></td>
+</tr>
+<tr>
+<td valign="top" width="185"><p>3. x<sup>7</sup></p></td>
+<td valign="top" width="185"><p>3. x<sup>-7</sup></p></td>
+</tr>
+</tbody></table>
 
 ## Appendix roots
 Appendix roots are roots that are based on other roots. Here is how they are typically listed in the Ithkuil I lexicon:
