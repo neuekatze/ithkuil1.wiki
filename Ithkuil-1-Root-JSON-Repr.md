@@ -184,6 +184,7 @@ If the pattern 2 and pattern 3 are defined only using one sentence like this exa
 </tbody></table>
 
 
+The note key also specifies a note about the root given in the lexicon page.
 
 ## Appendix roots
 Appendix roots are roots that depend on other roots to be defined. Here is how they are typically listed in the Ithkuil I lexicon:
