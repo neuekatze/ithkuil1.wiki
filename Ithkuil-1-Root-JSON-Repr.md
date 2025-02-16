@@ -53,6 +53,13 @@ The root table is split into two **formalities**, then into three **patterns**, 
 
 so **`IP2S3`** is **informal pattern 2 stem 3**.
 
+We could also omit the pattern, the stem and the formality however we desire like this:
+
+* `IP3` can refer to any informal pattern 3 regardless of stem
+* `FS1` can refer to any formal stem 3 regardless of pattern 
+* `P1S2` can refer to any pattern 1 stem 2 regardless of formality
+* etc.
+
 
 To encode this to JSON, one should put the name of the root, then one should first encode the biliteral root in an array with the first and second chunk of the root seperate (both lowercase). Then it should list each pattern as an array with 3 stems each. The patterns being `ip1, ip2, ip3, fp1, fp2, fp3`.
 
@@ -101,7 +108,7 @@ To encode this to JSON, one should put the name of the root, then one should fir
 </code></pre>
 </details>
 
-There is also the boolean value of `formality` that specifies if a root makes a distinction of formality. If it doesnt, then formal pattern values are omitted. Here is an example of a root that doesnt have a formality:
+There is also the boolean value of `formality` that specifies if a root makes a distinction of formality. If it doesnt, then formal pattern values are omitted. Here is an example of a root that doesnt have a specified formality:
 
 <table border="1" cellpadding="0" cellspacing="0">
 <tbody><tr>
@@ -188,8 +195,28 @@ SSD is a special affix whose meaning is specific to each root. Think of it as 10
 
 > SSD Suffix = -V<sub>1</sub><b>t’</b> used as follows: 1) meat of fruit, 2) seed within fruit, 3) rind, 4) juice, 5) flavor, 6) odor of fruit, 7) oil, 8) [unassigned/specific to individual root] 9) fermented juice, i.e., wine
 
-These degrees are added to the normal root under the array `ssd`. Unallocated/unassigned degrees are listed as empty strings.
-
+These degrees are added to the normal root under the array `ssd` like this. Unallocated/unassigned degrees are listed as empty strings.
+```
+"ssd": [
+    {
+      "all": ["meat of fruit", "seed within fruit", "rind", ...]
+    }
+  ]
+```
+The reason why we don't just list the degrees directly is because some roots have SSDs that apply to specific stems. (In the example above this is not true so `all` is used.) For example:
+```
+SSD derivatives for Informal Stem 1: awl, pliers, screwdriver, wrench, pick, shovel/spade, chisel, file, stick/pole/bar
+SSD derivatives for Informal Stem 2:  wheel, jack, wedge, fulcrum, pulley, sling, lever, gear, spool
+```
+In that case, we follow the shortenings I listed but in lowercase and add them like this:
+```
+"ssd": [
+    {
+      "is1": ["awl", "pliers", "screwdriver", ...]
+      "is2": ["wheel", "jack", "wedge", ...]
+    }
+  ]
+```
 <details>
   <summary>Click to see JSON</summary>
 <pre><code>
