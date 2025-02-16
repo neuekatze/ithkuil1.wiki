@@ -250,7 +250,6 @@ In that case, we follow the shortenings I listed but in lowercase and add them l
       "is2": ["wheel", "jack", "wedge", ...]
     }
 ```
-<details>
 
 ## Affixes
 
